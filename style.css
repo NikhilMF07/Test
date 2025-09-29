@@ -1,0 +1,251 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.login-container {
+    height: 100vh;
+}
+
+.login-container {
+    /* display: flex;
+    flex-direction: row;
+    justify-content: center; */
+}
+
+.image-content {
+    position: relative;
+    background: url('new_bg.jpg') no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+}
+
+.image-content img {
+    width: 20%;
+}
+
+.text-content {
+    padding: 0 20px;
+    text-align: center;
+    justify-content: center;
+    margin-top: -65%;
+}
+
+.image-content h2 {
+
+}
+.image-content p {
+
+}
+
+.login-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.login-card {
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    max-width: 450px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.login-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+}
+#loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card-header-custom {
+    background: transparent;
+    border: none;
+    text-align: center;
+    padding: 2.5rem 2rem 1rem;
+}
+
+.card-header-custom h2 {
+    color: #2c3e50;
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.card-header-custom p {
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+.form-floating {
+    margin-bottom: 1.5rem;
+}
+
+.form-floating input {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    padding: 1.2rem 1rem 0.4rem;
+}
+
+.form-floating input:focus {
+    background: white;
+    border-color: #010b36;
+    box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.15);
+}
+
+.form-floating label {
+    color: #6c757d;
+    font-weight: 500;
+    padding: 1rem;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label {
+    transform: scale(0.85) translateY(-1.9rem) translateX(0.50rem);
+}
+
+.form-floating>.form-control-plaintext:focus, .form-floating>.form-control-plaintext:not(:placeholder-shown), .form-floating>.form-control:focus, .form-floating>.form-control:not(:placeholder-shown) {
+    padding-top: 0;
+    padding-bottom: 0px;
+}
+
+.btn-login {
+    background: #000000;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.8rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    background-color: #081d3d;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.forgot-password {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: #09028d;
+    text-decoration: underline;
+}
+
+.signup-section {
+    border-top: 1px solid #e9ecef;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    text-align: center;
+}
+
+.input-group-text {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+}
+
+.form-control-icon {
+    border-left: none;
+    border-radius: 0 12px 12px 0;
+}
+
+@media (max-width: 768px) {
+    .image-section {
+        display: none;
+    }
+    .login-container {
+        background: url(new_bg.jpg);
+        background-size: 150%;
+    }
+    .image-content {
+        background: white;
+        height: 0dvh;
+        overflow: unset;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .image-content h2 {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .image-content p {
+        font-size: 10px;
+        font-weight: bold;
+    }
+
+    .text-content {
+        padding: 0 20px;
+        text-align: center;
+        justify-content: center;
+        margin-top: 12%;
+    }
+
+    body {
+        background-size: 438dvw;
+        background-position-x: -60px;
+        background-repeat: no-repeat;
+    }
+    
+    .image-overlay h1 {
+        font-size: 2.5rem;
+    }
+    
+    .login-section {
+        padding: 1rem;
+        margin-left: 0;
+    }
+    
+    .card-header-custom {
+        padding: 2rem 1.5rem 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .image-overlay h1 {
+        font-size: 2rem;
+    }
+    
+    .card-header-custom h2 {
+        font-size: 1.8rem;
+    }
+}
