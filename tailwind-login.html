@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in to your Account — Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Ubuntu", "Cantarell", "Noto Sans", "Helvetica Neue", "Arial", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 10px 30px -10px rgba(31, 41, 55, 0.25)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="min-h-screen bg-gradient-to-br from-indigo-100 via-white to-pink-100 font-sans">
+    <main class="mx-auto max-w-7xl p-4 md:p-8">
+      <!-- Shell card -->
+      <div class="grid overflow-hidden rounded-3xl bg-white/70 shadow-soft ring-1 ring-black/5 backdrop-blur supports-backdrop-blur:bg-white/60 md:grid-cols-2">
+        <!-- Left: Form -->
+        <section class="order-2 p-6 sm:p-10 md:order-1">
+          <div class="mb-8 flex items-center gap-3">
+            <img src="logo-2.png" alt="Logo" class="h-10 w-10 rounded-xl object-contain shadow-sm ring-1 ring-black/10" onerror="this.style.display='none'" />
+            <div>
+              <h2 class="text-xl font-semibold text-slate-800">Maruti Flex Traders LLP</h2>
+              <p class="text-xs text-slate-500">Let's Grow Business Together</p>
+            </div>
+          </div>
+
+          <h1 class="mb-6 text-2xl font-semibold text-slate-900">Sign in to your Account</h1>
+
+          <form class="space-y-5" action="#" method="post">
+            <!-- Email -->
+            <div>
+              <label for="email" class="mb-2 block text-sm font-medium text-slate-700">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="Enter email"
+                class="block w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 placeholder-slate-400 shadow-sm outline-none transition focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/15"
+              />
+            </div>
+
+            <!-- Password -->
+            <div>
+              <div class="mb-2 flex items-center justify-between">
+                <label for="password" class="block text-sm font-medium text-slate-700">Password</label>
+                <a href="#" class="text-sm font-medium text-indigo-600 hover:text-indigo-700">Forgot password?</a>
+              </div>
+              <input
+                id="password"
+                name="password"
+                type="password"
+                required
+                placeholder="Enter password"
+                class="block w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-900 placeholder-slate-400 shadow-sm outline-none transition focus:border-indigo-500 focus:bg-white focus:ring-4 focus:ring-indigo-500/15"
+              />
+            </div>
+
+            <!-- Remember me -->
+            <div class="flex items-center justify-between">
+              <label class="inline-flex items-center gap-3 text-slate-700">
+                <input type="checkbox" class="h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500" />
+                <span class="text-sm">Remember me</span>
+              </label>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 hover:shadow focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-indigo-600/25">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5">
+                <path fill-rule="evenodd" d="M4.5 4.5a.75.75 0 01.75-.75h9a.75.75 0 010 1.5H6.31l12.22 12.22a.75.75 0 11-1.06 1.06L5.25 6.31V13.5a.75.75 0 01-1.5 0v-9z" clip-rule="evenodd" />
+              </svg>
+              Sign In
+            </button>
+
+            <p class="pt-2 text-center text-sm text-slate-600">
+              Not registered yet?
+              <a href="#" class="font-semibold text-indigo-600 hover:text-indigo-700">Create an account</a>
+            </p>
+          </form>
+        </section>
+
+        <!-- Right: Illustration / gradient -->
+        <aside class="relative order-1 flex min-h-[14rem] items-center justify-center overflow-hidden bg-gradient-to-br from-indigo-600 via-blue-600 to-fuchsia-600 p-8 md:order-2">
+          <!-- soft glow background shapes -->
+          <div class="pointer-events-none absolute -top-24 -left-20 h-72 w-72 rounded-full bg-fuchsia-400/40 blur-3xl"></div>
+          <div class="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-indigo-400/40 blur-3xl"></div>
+
+          <!-- circular art container -->
+          <div class="relative grid h-80 w-80 place-items-center rounded-full bg-gradient-to-tr from-white/20 via-white/10 to-transparent p-2 ring-8 ring-white/20 backdrop-blur-md md:h-[26rem] md:w-[26rem]">
+            <div class="relative h-full w-full overflow-hidden rounded-full bg-indigo-900/20">
+              <img src="login-2.png" alt="Login Illustration" class="h-full w-full object-cover mix-blend-screen" onerror="this.src='login.jpg'" />
+            </div>
+
+            <!-- floating icon pills to mimic screenshot vibe -->
+            <div class="pointer-events-none absolute -right-2 top-10 rounded-full bg-white p-3 shadow-lg ring-1 ring-slate-900/5 md:p-4">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-orange-400/20 text-orange-500 md:h-8 md:w-8">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 md:h-5 md:w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 5a1 1 0 112 0v6a1 1 0 11-2 0V7zM11 9a1 1 0 100 2H15a1 1 0 100-2H11z"/></svg>
+              </span>
+            </div>
+            <div class="pointer-events-none absolute left-2 bottom-10 rounded-full bg-white p-3 shadow-lg ring-1 ring-slate-900/5 md:p-4">
+              <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-400/20 text-indigo-600 md:h-8 md:w-8">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 md:h-5 md:w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3a2 2 0 00-2 2v10.586A2 2 0 003.586 17L7 20.414A2 2 0 008.414 21H19a2 2 0 002-2V5a2 2 0 00-2-2H5z"/></svg>
+              </span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Footer note -->
+      <p class="mt-6 text-center text-xs text-slate-500">Built with Tailwind CSS CDN for quick prototyping.</p>
+    </main>
+  </body>
+</html>
